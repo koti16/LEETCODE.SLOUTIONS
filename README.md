@@ -7,6 +7,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/0001-two-sum/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1929-concatenation-of-array/) | Easy |
 ## Hash Table
@@ -21,4 +22,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1672-richest-customer-wealth/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 <!---LeetCode Topics End-->
