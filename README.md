@@ -13,6 +13,7 @@ coding
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1732-find-the-highest-altitude/) | Easy |
 | [1929-concatenation-of-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1929-concatenation-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1991-find-the-middle-index-in-array/) | Easy |
 ## Hash Table
@@ -37,6 +38,7 @@ coding
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
 | [0724-find-pivot-index](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1480-running-sum-of-1d-array/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1991-find-the-middle-index-in-array/) | Easy |
 ## Design
 | Problem Name | Difficulty |
