@@ -44,4 +44,12 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
