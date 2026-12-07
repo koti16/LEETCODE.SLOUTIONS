@@ -8,6 +8,7 @@ coding
 | ------- | ------- |
 | [0001-two-sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
 | [0724-find-pivot-index](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0724-find-pivot-index/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -50,6 +51,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0344-reverse-string/) | Easy |
 ## String
