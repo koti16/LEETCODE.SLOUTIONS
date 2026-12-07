@@ -20,6 +20,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/0001-two-sum/) | Easy |
+| [0003-longest-substring-without-repeating-characters](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -51,5 +52,10 @@ coding
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 <!---LeetCode Topics End-->
