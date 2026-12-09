@@ -7,6 +7,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
@@ -52,6 +53,7 @@ coding
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
@@ -72,4 +74,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
