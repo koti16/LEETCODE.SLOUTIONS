@@ -12,6 +12,7 @@ coding
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0031-next-permutation/) | Medium |
+| [0033-search-in-rotated-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
@@ -89,4 +90,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 <!---LeetCode Topics End-->
