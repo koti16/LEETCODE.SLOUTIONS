@@ -14,6 +14,7 @@ coding
 | [0031-next-permutation](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
@@ -105,6 +106,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
