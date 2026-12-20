@@ -17,6 +17,7 @@ coding
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
+| [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
 | [0724-find-pivot-index](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -87,6 +88,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0011-container-with-most-water/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,4 +105,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
 <!---LeetCode Topics End-->
