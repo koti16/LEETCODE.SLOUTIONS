@@ -48,6 +48,7 @@ coding
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0263-ugly-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0263-ugly-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
