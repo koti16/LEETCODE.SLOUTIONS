@@ -40,6 +40,7 @@ coding
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
 | [1929-concatenation-of-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/1929-concatenation-of-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -48,6 +49,7 @@ coding
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0263-ugly-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Prefix Sum
@@ -126,4 +128,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
