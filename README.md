@@ -14,6 +14,7 @@ coding
 | [0031-next-permutation](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+| [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0152-maximum-product-subarray/) | Medium |
@@ -75,6 +76,7 @@ coding
 | [0026-remove-duplicates-from-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0031-next-permutation/) | Medium |
+| [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0142-linked-list-cycle-ii/) | Medium |
@@ -96,6 +98,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
@@ -165,4 +168,12 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
