@@ -67,6 +67,7 @@ coding
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0155-min-stack/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -176,4 +177,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0075-sort-colors/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
