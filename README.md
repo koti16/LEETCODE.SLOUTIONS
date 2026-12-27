@@ -71,6 +71,7 @@ coding
 | ------- | ------- |
 | [0155-min-stack](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0155-min-stack/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
+| [0901-online-stock-span](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0901-online-stock-span/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,8 +185,17 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0155-min-stack/) | Medium |
+| [0901-online-stock-span](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0901-online-stock-span/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0997-find-the-town-judge](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0997-find-the-town-judge/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0901-online-stock-span/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
