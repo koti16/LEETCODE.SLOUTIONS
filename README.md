@@ -57,6 +57,7 @@ coding
 | ------- | ------- |
 | [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0263-ugly-number/) | Easy |
+| [0738-monotone-increasing-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0738-monotone-increasing-digits/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -112,6 +113,7 @@ coding
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0011-container-with-most-water/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
+| [0738-monotone-increasing-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0738-monotone-increasing-digits/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
