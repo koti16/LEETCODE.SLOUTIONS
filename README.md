@@ -18,6 +18,7 @@ coding
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
@@ -97,6 +98,7 @@ coding
 | [0015-3sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0015-3sum/) | Medium |
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -117,6 +119,7 @@ coding
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
+| [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -154,4 +157,12 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
