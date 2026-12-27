@@ -36,6 +36,7 @@ coding
 | [0001-two-sum](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
+| [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -73,6 +74,7 @@ coding
 | [0027-remove-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0031-next-permutation/) | Medium |
 | [0125-valid-palindrome](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
@@ -132,4 +134,12 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
