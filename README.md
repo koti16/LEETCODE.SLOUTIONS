@@ -25,6 +25,7 @@ coding
 | [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
 | [0724-find-pivot-index](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
+| [0997-find-the-town-judge](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0997-find-the-town-judge/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/1480-running-sum-of-1d-array/) | Easy |
@@ -41,6 +42,7 @@ coding
 | [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0142-linked-list-cycle-ii/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
+| [0997-find-the-town-judge](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0997-find-the-town-judge/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -182,4 +184,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0155-min-stack/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0997-find-the-town-judge](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0997-find-the-town-judge/) | Easy |
 <!---LeetCode Topics End-->
