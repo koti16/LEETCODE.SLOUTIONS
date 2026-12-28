@@ -157,6 +157,7 @@ coding
 | [0141-linked-list-cycle](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0142-linked-list-cycle-ii/) | Medium |
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
+| [0206-reverse-linked-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0328-odd-even-linked-list/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -200,4 +201,8 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0901-online-stock-span/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
