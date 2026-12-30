@@ -57,6 +57,7 @@ coding
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0070-climbing-stairs/) | Easy |
 | [0258-add-digits](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0263-ugly-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0509-fibonacci-number/) | Easy |
@@ -141,6 +142,7 @@ coding
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+| [0070-climbing-stairs](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0509-fibonacci-number/) | Easy |
@@ -218,5 +220,6 @@ coding
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
