@@ -25,6 +25,7 @@ coding
 | [0303-range-sum-query-immutable](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0303-range-sum-query-immutable/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0334-increasing-triplet-subsequence/) | Medium |
 | [0724-find-pivot-index](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0724-find-pivot-index/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [0997-find-the-town-judge](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/1004-max-consecutive-ones-iii/) | Medium |
@@ -95,6 +96,7 @@ coding
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0344-reverse-string/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -115,6 +117,7 @@ coding
 | [0148-sort-list](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
+| [0905-sort-array-by-parity](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/koti16/LEETCODE.SLOUTIONS/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
